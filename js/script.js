@@ -1,7 +1,6 @@
-const imie = prompt("Jak masz na imię?");
+const button = document.querySelector("#toggle-btn");
+const more = document.querySelector("#more");
 
-    if (imie) {
-      alert("Cześć, " + imie + "!");
-    } else {
-      alert("Nie podano imienia.");
-    }
+button.addEventListener("click", () => {
+  more.hidden = false;
+});
