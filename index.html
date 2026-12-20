@@ -1,35 +1,33 @@
 <!DOCTYPE html>
 <html lang="pl">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Start | Moje portfolio</title>
-  <link rel="stylesheet" href="css/style.css">
-</head>
-<body>
-  <header>
-    <h1>Moje portfolio</h1>
-  </header>
-  <nav>
-    <ul>
-      <li><a href="index.html">Start</a></li>
-      <li><a href="about.html">O mnie</a></li>
-      <li><a href="projects.html">Projekty</a></li>
-      </ul>
-    </nav>
-  
-  <main>
-    <h2>Krzysztof Rosicki</h2>
-    <p>Uczę się tworzyć strony w HTML, CSS i JavaScript.</p>
-    <button id="toggle-btn" type="button">Pokaż więcej</button>
-    <section id="more" hidden>
-      <h3>Czego się uczę</h3>
-      <p>HTML,CSS, JavaScript , publikacja przez GitHub Pages, C# , SQL ,Python</p>
-    </section>
-  </main>
-  <footer>
-    <p>&copy; 2026 Krzysztof Rosicki</p>
-  </footer>
-  <script src="js/script.js"></script>
-</body>
+    <head>
+        <meta charset="utf-8">
+        <link rel="stylesheet" href="style.css">
+        <title>Portfolio</title>
+    </head>
+    <body>
+        <nav>
+            <button><a href="index.html">Strona główna</a></button>
+            <button><a href="project.html">Projekty</a></button>
+            <button><a href="about.html">O mnie</a></button>
+        </nav>
+        <main>
+            <section>
+                <h2>O mnie</h2>
+                <p>Witaj! Nazywam się Krzysztof Rosicki, jestem pasjonatem tworzenia stron internetowych oraz studentem informatyki. Na tej stronie znajdziesz moje projekty oraz informacje kontaktowe.</p>
+            </section>
+
+            <section>
+                <h2>Ciekawostka</h2>
+                <p id="ciekawostka">Kliknij przycisk, żeby poznać ciekawostkę o programowaniu.</p>
+                <button id="przycisk-ciekawostka" type="button">Pokaż ciekawostkę</button>
+            </section>
+        </main>
+        <h1>Witaj na mojej stronie z portfolio!</h1>
+
+        <script src="skrypt.js"></script>
+    </body>
+    <footer>
+        <p>&copy; 2024 Krzysztof Rosicki</p>
+    </footer>
 </html>
