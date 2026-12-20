@@ -25,3 +25,14 @@ a{
 h1{
     color: #2e2e2e;
 }
+ul{
+    text-align: left;
+    width: fit-content;
+    margin-left: 20px;
+}
+h3,h2{
+    
+    text-align: left;
+    width: fit-content;
+    margin-left: 20px;
+}
