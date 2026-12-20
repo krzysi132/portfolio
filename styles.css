@@ -36,17 +36,3 @@ h3,h2{
     width: fit-content;
     margin-left: 20px;
 }
-
-
-    nav button {
-        display: block;
-        width: calc(100% - 4px);
-    }
-    ul {
-        max-width: 100%;
-        margin-left: 10px;
-    }
-    h3,h2 {
-        margin-left: 10px;
-    }
-
